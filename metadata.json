@@ -1,0 +1,6 @@
+{
+  "name": "Glow Hera",
+  "description": "Luxury Sri Lankan skincare storefront with detailed ingredient guides, LKR checkout, islandwide delivery, and full store administration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
